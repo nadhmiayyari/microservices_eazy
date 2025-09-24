@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001
+      author: ayari
+      changes:
+        - sqlFile:
+            path: classpath:schema.sql
+            relativeToChangelogFile: false
